@@ -30,9 +30,9 @@ Prospective students be aware that MDS typically follows a one week-shifted sche
 |Post-Graduation Work Permit (PGWP) Workshop                            |Mar 2027     |
 |Mentoring Wrap-Up Event (for students registered in mentoring program) |Mar 2027      |
 |Career Talk                                                            |Apr 2027     |
+|Capstone Hackathon                                                     |April 26 - April 28, 2027|
 |End-of-program Celebration                                             |End of June, 2027   |
 |Graduation Ceremony*                                                   |Late Nov, 2027     |
-|Capstone Hackathon                                                     |TBD|
 |Alumni Reunion                                                         |TBD|
 
 
