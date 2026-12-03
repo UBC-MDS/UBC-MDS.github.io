@@ -18,15 +18,16 @@ Prospective students be aware that MDS typically follows a one week-shifted sche
 |Last Day of Semester 1 (Blocks 1-3)                                    |Dec 21st, 2026     |
 |Holiday Party (MDS-V)                                                  |Dec 2026     |
 |Start Day of Semester 2 (Blocks 4-6)                                   |Jan 5th, 2027      |
-|The Art of Building Connections for Job Search                         |Jan 2027   |
+|The Art of Building Connections for Job Search                         |Jan 12th, 2027   |
+|Resume & Cover Letter Writing                                          |Jan 26th, 2027   |
+|Capstone Fair                                                          |Jan 29th, 2027  |
 |Semester 2 (Blocks 4-6) Midterm Break                                  |Feb 8th - 12th, 2027|
-|Resume & Cover Letter Writing                                          |Jan/Feb 2027   |
+|Interview Skills Workshop                                              |Feb 18th, 2027   |
+|Resume Review Sessions                                                 |Feb 19th, 2027   |
 |Career Talk                                                            |Feb 2027   |
-|Capstone Fair                                                          |Feb 2027  |
-|Interview Skills Workshop                                              |Feb 2027   |
 |Technical Interview Clinic                                             |Feb/Mar 2027   |
+|Job Offer Negotiation                                                  |Mar 11th, 2027     |
 |Career Talk                                                            |Mar 2027 |
-|Job Offer Negotiation                                                  |Mar 2027     |
 |Post-Graduation Work Permit (PGWP) Workshop                            |Mar 2027     |
 |Mentoring Wrap-Up Event (for students registered in mentoring program) |Mar 2027      |
 |Career Talk                                                            |Apr 2027     |
