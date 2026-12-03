@@ -15,8 +15,8 @@ Prospective students be aware that MDS typically follows a one week-shifted sche
 |Team Building Workshop #2                                              |Nov 26th, 2026|
 |Mentoring Kick-off Event (for students registered in mentoring program)|Nov 2026  |
 |LinkedIn webinar                                                       |Dec 8th, 2026     |
+|Holiday Party (MDS-V)                                                  |Dec 9th 2026     |
 |Last Day of Semester 1 (Blocks 1-3)                                    |Dec 21st, 2026     |
-|Holiday Party (MDS-V)                                                  |Dec 2026     |
 |Start Day of Semester 2 (Blocks 4-6)                                   |Jan 5th, 2027      |
 |The Art of Building Connections for Job Search                         |Jan 12th, 2027   |
 |Resume & Cover Letter Writing                                          |Jan 26th, 2027   |
