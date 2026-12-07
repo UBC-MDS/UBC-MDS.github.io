@@ -24,12 +24,12 @@ Prospective students be aware that MDS typically follows a one week-shifted sche
 |Semester 2 (Blocks 4-6) Midterm Break                                  |Feb 8th - 12th, 2027|
 |Interview Skills Workshop                                              |Feb 18th, 2027   |
 |Resume Review Sessions                                                 |Feb 19th, 2027   |
-|Career Talk                                                            |Feb 2027   |
-|Technical Interview Clinic                                             |Feb/Mar 2027   |
+|Career Talk                                                            |Feb 23rd, 2027   |
+|Technical Interview Clinic                                             |Feb 24th, 2027   |
 |Job Offer Negotiation                                                  |Mar 11th, 2027     |
+|Mentoring Wrap-Up Event (for students registered in mentoring program) |Mar 30th, 2027      |
 |Career Talk                                                            |Mar 2027 |
 |Post-Graduation Work Permit (PGWP) Workshop                            |Mar 2027     |
-|Mentoring Wrap-Up Event (for students registered in mentoring program) |Mar 2027      |
 |Career Talk                                                            |Apr 2027     |
 |Capstone Hackathon                                                     |April 26 - April 28, 2027|
 |End-of-program Celebration                                             |End of June, 2027   |
